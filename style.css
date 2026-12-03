@@ -1,0 +1,35 @@
+body{
+    background-color:rgb(34, 34, 50)
+}
+h1{
+    font-family:fantasy;
+    color:blanchedalmond;
+    text-align: center;
+    margin: 50px auto;
+    font-size: 60px;
+}
+.four-button{
+    display:grid;
+    grid-template-columns:repeat(2, auto);
+    gap: 40px;
+    width:fit-content;
+    align-items: center;
+    margin:0 auto;
+}
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+}
+.first-button{
+    background-color: green;
+}
+.second-button{
+    background-color: red;
+}
+.third-button{
+    background-color: yellow;
+}
+.fourth-button{
+    background-color: blue;
+}

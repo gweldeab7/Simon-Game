@@ -1,23 +1,14 @@
-var button = document.querySelectorAll("button");
+var buttonColors = ["green", "red", "yellow", "blue"];
 
-for(let i =0;i<button.length;i++){
-    button[i].addEventListener("click", function(){
-        switch(i){
-            case 0:
-                alert("This is Green");
-                break;
-            case 1:
-                alert("This is Red");
-                break;
-            case 2:
-                alert("This is Yellow");
-                break;
-            case 3:
-                alert("This is Blue");
-                break;
-            default:
-                alert("Not a button");
+var gamePatter=[];
+ 
 
-        }
-    })
+function nextSequence(){
+    var randomNumber = Math.floor(Math.random()*4);
+    return randomNumber;
 }
+
+var randomColor = buttonColors[nextSequence()];
+gamePatter.push(randomColor);
+
+$("."+randomColor).fadeOut(100).fadeIn(100);

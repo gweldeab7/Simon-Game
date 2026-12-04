@@ -21,15 +21,15 @@ button{
     height: 100px;
     border-radius: 20px;
 }
-.first-button{
+.green{
     background-color: green;
 }
-.second-button{
+.red{
     background-color: red;
 }
-.third-button{
+.yellow{
     background-color: yellow;
 }
-.fourth-button{
+.blue{
     background-color: blue;
 }

@@ -21,15 +21,15 @@ button{
     height: 100px;
     border-radius: 20px;
 }
-.green{
+#green{
     background-color: green;
 }
-.red{
+#red{
     background-color: red;
 }
-.yellow{
+#yellow{
     background-color: yellow;
 }
-.blue{
+#blue{
     background-color: blue;
 }

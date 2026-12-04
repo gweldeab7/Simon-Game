@@ -11,4 +11,4 @@ function nextSequence(){
 var randomColor = buttonColors[nextSequence()];
 gamePatter.push(randomColor);
 
-$("."+randomColor).fadeOut(100).fadeIn(100);
+$("#"+randomColor).fadeOut(100).fadeIn(100);
